@@ -9,7 +9,7 @@ repositories {
 dependencies {
     ...
     compile 'com.marshalchen.ultimaterecyclerview:library:0.3.0'
-}
+}```
 ##Usage
 ##Features
 ##Swipe to refresh
