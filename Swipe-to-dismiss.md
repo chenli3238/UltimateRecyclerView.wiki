@@ -1,5 +1,6 @@
-swipe to dismiss:
 
+#### Set swipe to dismiss:
+![ultimate_recyclerview](https://bytebucket.org/marshalchen/images/raw/f4794974d8de71ab1d0f0efddda556df7e792df2/ultimaterecyclerview/ultimate_recyclerview3.gif)
 ```java
   ultimateRecyclerView.setSwipeToDismissCallback(new SwipeToDismissTouchListener.DismissCallbacks() {
             @Override
@@ -22,4 +23,3 @@ swipe to dismiss:
             }
         });
  ```
- 
