@@ -1,6 +1,40 @@
 
 this is not too useful if u copy everything from this example, but this will give you the idea how to work with the listfragment abstract
 
+The library or things to prepare...
+```java
+
+
+import android.os.Bundle;
+import android.support.annotation.NonNull;
+import android.support.annotation.Nullable;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+
+import com.hkm.disqus.api.ApiClient;
+import com.hkm.disqus.api.exception.ApiException;
+import com.hkm.disqus.api.model.Response;
+import com.hkm.disqus.api.model.posts.Post;
+import com.hkm.editorial.disqusapi.adapterDisqusComments;
+import com.hkm.editorial.life.LifeCycleApp;
+import com.marshalchen.ultimaterecyclerview.UltimateRecyclerView;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+
+import retrofit.Callback;
+import retrofit.RetrofitError;
+
+
+```
+
+
+The content...
 ```java
 
 
