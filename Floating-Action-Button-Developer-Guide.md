@@ -1,6 +1,14 @@
         
+
+
+There are few FAB buttons we can use
+- [com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.JellyBeanFloatingActionButton](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/floatingbutton_grid_layout.xml#L55-L63) mainly comes with the transparent background
+
+- Material FAB. See the sample [configuration](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/activity_main.xml#L47-L56) and it also documented in a separated xml file [com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/floating_view.xml)
+
+
 ##Showing and hiding toolbar and floating button:
-![ultimate_recyclerview](https://bytebucket.org/marshalchen/images/raw/b93b542a517f7c32a72010813c82fdd9c2b97857/ultimaterecyclerview/ultimate_recyclerview4.gif)
+
 ```java
   ultimateRecyclerView.setScrollViewCallbacks(new ObservableScrollViewCallbacks() {
             @Override
@@ -20,6 +28,9 @@
             }
         });        
  ```
+As the result, you will able to get something like this:
+![ultimate_recyclerview](https://bytebucket.org/marshalchen/images/raw/b93b542a517f7c32a72010813c82fdd9c2b97857/ultimaterecyclerview/ultimate_recyclerview4.gif)
+
 
 ## FloatingActionsMenu
 
