@@ -1,5 +1,6 @@
         
 
+First of all, the most basic source is found from [another library](https://github.com/futuresimple/android-floating-action-button) but it has been done so many works and this library has becoming irrelevant.
 
 There are few FAB buttons we can use
 - One piece of half transparent button [com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.JellyBeanFloatingActionButton](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/floatingbutton_grid_layout.xml#L55-L63) mainly comes with the transparent background
