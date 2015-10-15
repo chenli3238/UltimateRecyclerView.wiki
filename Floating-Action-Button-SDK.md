@@ -5,9 +5,9 @@ First of all, the most basic source is found from [another library](https://gith
 There are few FAB buttons we can use
 - One piece of half transparent button [com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.JellyBeanFloatingActionButton](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/floatingbutton_grid_layout.xml#L55-L63) mainly comes with the transparent background
 
-- Material FAB as One Solid button also found in [FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/wiki/Floating-Action-Button-Developer-Guide#floatingactionsmenu) 
+- Material FAB as One Solid button also found in [FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/wiki/Floating-Action-Button-SDK#floatingactionsmenu) 
 
-- Material FAB Menu. See the sample [configuration](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/activity_main.xml#L47-L56) and it also documented in a separated xml file [com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/floating_view.xml). Please also refer to [FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/wiki/Floating-Action-Button-Developer-Guide#floatingactionsmenu) 
+- Material FAB Menu. See the sample [configuration](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/activity_main.xml#L47-L56) and it also documented in a separated xml file [com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/floating_view.xml). Please also refer to [FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/wiki/Floating-Action-Button-SDK#floatingactionsmenu) 
 
 
 ##Showing and hiding toolbar and floating button:
