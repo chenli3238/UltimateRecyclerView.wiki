@@ -9,7 +9,22 @@ There are few FAB buttons we can use
 
 - Material FAB Menu. See the sample [configuration](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/activity_main.xml#L47-L56) and it also documented in a separated xml file [com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/blob/dev/UltimateRecyclerView/app/src/main/res/layout/floating_view.xml). Please also refer to [FloatingActionsMenu](https://github.com/cymcsg/UltimateRecyclerView/wiki/Floating-Action-Button-SDK#floatingactionsmenu) 
 
+##Example for JellyBeanFloatingActionButton
+```xml
 
+    <com.marshalchen.ultimaterecyclerview.ui.floatingactionbutton.JellyBeanFloatingActionButton
+        android:id="@+id/custom_urv_add_floating_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        app:icon="@mipmap/ic_filter_v2"
+        app:urv_fab_alphaPressed="0.93"
+        app:urv_fab_alphaNormal="0.93"
+        app:urv_fab_colorNormal="@color/main_fab_background"
+        app:urv_fab_colorPressed="@color/main_fab_press_background" />
+
+```
 ##Showing and hiding toolbar and floating button:
 
 ```java
